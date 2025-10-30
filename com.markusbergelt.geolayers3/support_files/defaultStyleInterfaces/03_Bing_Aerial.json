@@ -1,0 +1,20 @@
+﻿{"GL3requiredVersion":"0.0.1",
+ "GL3jsonType": "styleInterface",
+ "name": "Bing Aerial",
+ "id": "bing1",
+ "type": "bing",
+ "labelInterfaceHint":2,
+ "fileFormat": "png",
+ "tou":"https://www.microsoft.com/en-us/maps/product/broadcast-terms",
+ "bingMapStyleName":"Aerial",
+ "bingApiKey":"",
+ "maxZoom":20,
+ "language":{
+    "id" : 49,
+    "name" : "English - United States",
+    "ISO639": "en",
+    "IETFBCP47": "en-US",
+    "units" : "mi"
+ }
+}
+

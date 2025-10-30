@@ -1,0 +1,18 @@
+
+1. Copy the com.markusbergelt.geolayers3 folder to the following location:
+Win: C:\Program Files (x86)\Common Files\Adobe\CEP\extensions\
+Mac: System disk/Library (Chinese name: Resource Library)/Application Support/Adobe/CEP/extensions
+
+2. Run Add Keys.reg in Win, and run install-as-admin in Mac
+
+3. Open the AE software settings and check *Allow scripts to read, write and access the network
+Win: Edit-Preferences-General
+Mac: After Effects CC-Preferences-General
+
+AE CC2019.1 or higher:
+Win: Edit-Preferences-Scripts and Expressions
+Mac: After Effects CC-Preferences-Scripts and Expressions
+
+4. Open the GEOlayers3 script under the top menu Window-Extensions of the software
+
+For more Plug-ins, go to our site: INTRO-HD.NET
